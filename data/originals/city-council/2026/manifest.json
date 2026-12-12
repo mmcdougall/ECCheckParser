@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "last_checked_at": "2026-11-17T22:52:41.859906Z",
+  "last_checked_at": "2026-12-11T23:22:41.618097Z",
   "meetings": [
     {
       "meeting_date": "2026-01-10",
@@ -665,6 +665,41 @@
             "size": 7051423,
             "sha256": "bef243e2aeab70707f2e1a603556b58f229eab18f882468bd9e3d27a8485a5cf",
             "source_url": "https://elcerritoca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3848,plainText=false)"
+          },
+          "revisions": []
+        }
+      }
+    },
+    {
+      "meeting_date": "2026-12-15",
+      "title": "Regular City Council Meeting",
+      "event_id": 1207,
+      "documents": {
+        "agenda": {
+          "current": {
+            "path": "agendas/2026-12-15 Agenda.pdf",
+            "file_id": 3896,
+            "official_name": "Agenda",
+            "published_at": "2026-12-10T11:39:27.863Z",
+            "downloaded_at": "2026-12-11T23:18:13.923447Z",
+            "last_checked_at": "2026-12-11T23:22:41.615310Z",
+            "size": 246788,
+            "sha256": "60f65cb914527a67ad7d1bbb41b3ff835672d989322dbf3e7ccd33514d46adf6",
+            "source_url": "https://elcerritoca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3896,plainText=false)"
+          },
+          "revisions": []
+        },
+        "agenda_packet": {
+          "current": {
+            "path": "agenda-packets/2026-12-15 Agenda Packet.pdf",
+            "file_id": 3897,
+            "official_name": "Packet",
+            "published_at": "2026-12-10T11:39:27.863Z",
+            "downloaded_at": "2026-12-11T23:18:14.385013Z",
+            "last_checked_at": "2026-12-11T23:22:41.618097Z",
+            "size": 6398937,
+            "sha256": "c1dcdef73a7fb7907204eed20da350575d93f5530ae6293615f980069c9b8ad3",
+            "source_url": "https://elcerritoca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3897,plainText=false)"
           },
           "revisions": []
         }
